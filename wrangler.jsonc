@@ -1,0 +1,1 @@
+{"$schema":"node_modules/wrangler/config-schema.json","compatibility_date":"2025-01-01","durable_objects":{"bindings":[{"class_name":"SnowManLobby","name":"SNOWMAN_LOBBY"}]},"main":"src/index.js","migrations":[{"new_sqlite_classes":["SnowManLobby"],"tag":"v1"}],"name":"snowman-relay","workers_dev":true}
